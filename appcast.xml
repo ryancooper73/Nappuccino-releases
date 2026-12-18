@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Nappuccino</title>
+    <item>
+      <title>Version 1.4.0</title>
+      <pubDate>Fri, 18 Dec 2026 14:48:35 GMT</pubDate>
+      <sparkle:version>115</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3><ul><li>upload the Sparkle key and document the update pipeline</li><li>EdDSA-sign releases and publish the Sparkle feed in CI</li><li>Sparkle feed and release publishing tools</li><li>styled DMG with Applications shortcut and background</li><li>offer to move Nappuccino to Applications on first launch</li><li>add Sparkle self-updater with a Check for Updates button</li><li>explain each wake flavor with a hover hint</li></ul><h3>Fixed</h3><ul><li>verify the app inside the DMG, drop dead draft check, correct rehearsal command</li><li>lazy updater, relaunch via NSWorkspace, stale move cleanup, gentle update reminders</li><li>keep the display awake by default and never silently drop the choice</li></ul>]]></description>
+      <enclosure url="https://github.com/ryancooper73/Nappuccino-releases/releases/download/v1.4.0/Nappuccino.dmg" length="3278510" type="application/octet-stream" sparkle:edSignature="E1vACrfbWywj/f/Vs9XW5WJfN3l1v196HG23GygcKNFQFP2zx7mO4OcQCKo1dhRUtOiw96F/6FU+lMAUF5/jBA=="/>
+    </item>
   </channel>
 </rss>

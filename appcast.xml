@@ -3,6 +3,19 @@
   <channel>
     <title>Nappuccino</title>
     <item>
+      <title>Version 1.4.1</title>
+      <pubDate>Fri, 18 Dec 2026 15:02:15 GMT</pubDate>
+      <sparkle:version>119</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Improved</h3>
+<ul>
+<li>The status window now explains the selected keep-awake mode right below the choice, so you don't have to hover to find out what it does.</li>
+<li>The status window comes to the front when it opens, so its tooltips and keyboard shortcuts work right away.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/ryancooper73/Nappuccino-releases/releases/download/v1.4.1/Nappuccino.dmg" length="3280872" type="application/octet-stream" sparkle:edSignature="JmGk9OoYrtnbpYHqTFpAbgsInwV1Dbpp4BaRG648W6Fcn6LAqIXpukz33nY8SFetp+QipWtJYZ+wN8RG8NNiAA=="/>
+    </item>
+    <item>
       <title>Version 1.4.0</title>
       <pubDate>Fri, 18 Dec 2026 14:48:35 GMT</pubDate>
       <sparkle:version>115</sparkle:version>
